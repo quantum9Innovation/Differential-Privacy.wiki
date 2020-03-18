@@ -18,8 +18,8 @@ Another benefit of the Laplace mechanism is that it allows for *query-adaptive* 
 
 ## The *other* parameters
 
-There are two other parameters—`sample_size` and `delta_f`. If you're an expert 👨‍💻 you may recognize this as the *sensitivity* of f. If you understand the basics behind the Laplace mechanism, feel free to add in the correct value of that parameter if known ahead of time. If you're not an expert or you don't know what this parameter should be, just pass in an integer to `sample_size` by writing something like `sample_size=15`. Make sure this is an integer. This represents the sample used to generate an idea of what `delta_f` should be. The more examples sampled the more accurate the resulting dataset will be, but this will add more computational cost. If you're unsure of what to set this parameter to, try somewhere between 10-15.
+There are two other parameters—`sample_size` and `delta_f`. If you're an expert 👨‍💻 you may recognize this as the *sensitivity* of f. If you understand the basics behind the Laplace mechanism, feel free to add in the correct value of that parameter if known ahead of time. If you're not an expert or you don't know what this parameter should be, just pass in an integer to `sample_size` by writing something like `sample_size=15`. Make sure this is an integer. This represents the sample used to generate an idea of what `delta_f` should be. The more examples sampled the more accurate the resulting dataset will be, but this will add more computational cost. If you're unsure of what to set this parameter to, just leave it blank.
 
 ## Help?
 
-This is complicated, and you can see an example of using this algorithm on the `lap_mechanism_ex.py` Good luck and happy coding! Made with ❤️ 
+This is complicated, and you can see an example of using this algorithm on the `lap_mechanism_ex.py`. Make sure to download the example .csv files, too. Good luck and happy coding! Made with ❤️ 

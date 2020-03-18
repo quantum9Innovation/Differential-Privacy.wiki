@@ -22,4 +22,4 @@ There are two other parameters—`sample_size` and `delta_f`. If you're an exper
 
 ## Help?
 
-This is complicated, and you can see an example of using this algorithm on the `lap_mechanism_ex.py`. Make sure to download the example .csv files, too. Good luck and happy coding! Made with ❤️ 
+This is complicated, and you can see an example of using this algorithm on the `lap-mechanism-ex.py`. Make sure to download the example .csv files, too. Good luck and happy coding! Made with ❤️ 

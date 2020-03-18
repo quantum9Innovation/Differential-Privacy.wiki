@@ -12,4 +12,8 @@ Working with boolean data 👍 ? Then you will probably want to use the randomiz
 you get the idea ...* 
 ```
 
+# Check it out!
+
+You can see a live demo by checking the test file at `rand-response-test.py` and downloading the test .csv file at `rr-test.py`. Have fun! Made with ❤️ 
+
 ***Don't actually include this in your file!**
